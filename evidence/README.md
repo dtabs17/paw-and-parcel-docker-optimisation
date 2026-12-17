@@ -1,6 +1,6 @@
 # Benchmark evidence
 
-The `build-times.csv` file contains the ten measured wall-clock build times from the November 2026 Pettopia Docker optimisation experiment. These are historical measurements, not new test runs.
+The `build-times.csv` file contains the ten measured wall-clock build times from the November 2026 Paw & Parcel Docker optimisation experiment. These are historical measurements, not new test runs.
 
 ## How the times were collected
 

@@ -1,6 +1,6 @@
-# Pettopia Docker Optimisation
+# Paw & Parcel Docker Optimisation
 
-I compared two Dockerfiles for the Spring Boot backend of [Pettopia Online Pet Store](https://github.com/dtabs17/Pettopia-Online-Pet-Store) to see how much smaller the final image could be and how the change affected build time.
+I compared two Dockerfiles for the Spring Boot backend of [Paw & Parcel Online Pet Store](https://github.com/dtabs17/paw-and-parcel) to see how much smaller the final image could be and how the change affected build time.
 
 The experiment compared a single-stage Docker image against a multi-stage build that uses a Java Development Kit (JDK) to compile the application and a Java Runtime Environment (JRE) to run the packaged JAR.
 
@@ -81,7 +81,7 @@ Docker and shell tools were used for building, timing and image inspection. Exce
 
 ## Scope and limitations
 
-The measurements came from a November 2026 working copy of the Pettopia backend. Repeating the original builds requires that historical source. This repository provides the Dockerfiles and recorded measurements, and the original source and build logs are unavailable here.
+The measurements came from a November 2026 working copy of the Paw & Parcel backend. Repeating the original builds requires that historical source. This repository provides the Dockerfiles and recorded measurements, and the original source and build logs are unavailable here.
 
 I verified that Java ran and the application JAR was present in the optimised image. A separate application startup attempt stopped when the MySQL connection was refused. Maven tests were skipped during packaging in both configurations. The experiment did not measure long-term build consistency or CI/CD performance.
 
