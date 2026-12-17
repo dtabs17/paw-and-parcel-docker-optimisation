@@ -1,6 +1,6 @@
 # Paw & Parcel Docker Optimisation
 
-I compared two Dockerfiles for the Spring Boot backend of [Paw & Parcel Online Pet Store](https://github.com/dtabs17/paw-and-parcel) to see how much smaller the final image could be and how the change affected build time.
+I compared two Dockerfiles for the Spring Boot backend of [Paw & Parcel](https://github.com/dtabs17/paw-and-parcel) to see how much smaller the final image could be and how the change affected build time.
 
 The experiment compared a single-stage Docker image against a multi-stage build that uses a Java Development Kit (JDK) to compile the application and a Java Runtime Environment (JRE) to run the packaged JAR.
 
