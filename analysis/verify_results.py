@@ -1,4 +1,4 @@
-"""Recalculate Pettopia Docker build-time results from the recorded CSV."""
+"""Recalculate Paw & Parcel Docker build-time results from the recorded CSV."""
 
 from __future__ import annotations
 
@@ -123,7 +123,7 @@ def main() -> None:
         parser.error(str(exc))
 
     result = calculate_results(measurements)
-    print("Pettopia Docker build-time verification (5 runs per configuration)")
+    print("Paw & Parcel Docker build-time verification (5 runs per configuration)")
     print(
         f"Baseline:    mean {result['baseline_mean']:.4f} s, "
         f"sample SD {result['baseline_sd']:.4f} s"
